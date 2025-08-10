@@ -1,0 +1,16 @@
+{
+    "name": "weather-dashboard/backend",
+    "description": "PHP backend for Weather Dashboard application",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "WeatherDashboard\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
